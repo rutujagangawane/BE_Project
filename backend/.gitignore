@@ -1,0 +1,63 @@
+# --- Python cache & build files ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.py.class
+*.egg-info/
+*.egg
+build/
+dist/
+
+# --- Virtual environments ---
+venv/
+env/
+.venv/
+.env/
+env.bak/
+
+# --- IDE / Editor settings ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# --- Environment variables ---
+.env
+*.env
+
+# --- Logs ---
+*.log
+logs/
+*.sqlite3
+
+# --- Unit test / coverage reports ---
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+.pytest_cache/
+
+# --- Docker ---
+*.pid
+*.tar
+docker-compose.override.yml
+
+# --- Jupyter / notebooks ---
+.ipynb_checkpoints/
+
+# --- Local database or temporary data ---
+*.db
+*.sqlite
+tmp/
+data/
+uploads/
+
+# --- FastAPI specific ---
+# If you use static files or user uploads
+staticfiles/
+media/
+
+# --- OS files ---
+Thumbs.db
